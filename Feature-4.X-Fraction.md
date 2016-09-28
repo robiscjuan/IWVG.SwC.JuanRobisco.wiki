@@ -21,3 +21,5 @@ subtraction(int numerator,int denominator)
 Ejemplo:
 Si tengo el objeto _f = new Fraction(5,2)_ y hago _f.multiplication(1,2)_ , f tendrá como numerator 4 y como denominator 2.
 
+
+Realizar los test correspondientes en _FractionTest_ .
