@@ -1,13 +1,17 @@
 ### Bienvenidos a la wiki de IWVG.SwC.JuanRobisco
 
+***
+
 ## Instrucciones
-**Cada programador creará una rama por mejora**. La rama se llamará **featureXX_NombreProgramador_**. La rama de cada programador se creará a partir de la rama **develop**. Una vez terminada la mejora, se hará un merge para incluir ese rama **featureXX_NombreProgramador_** en la rama develop.
+**Cada programador creará una rama por mejora**. La rama se llamará featureXX_NombreProgramador_. La rama de cada programador se creará a partir de la rama **develop**. Una vez terminada la mejora, se hará un merge para incluir ese rama featureXX_NombreProgramador_ en la rama develop.
 
 Como ejemplo, si a mi me toca realizar la mejora 1.2 mi rama será feature12JuanRobisco.
+
+***
 
 Las mejoras están agrupadas por la Class que se modifica:
 
 Feature 1: Point
 Feature 2: User
 Feature 3: DecimalCollection
-Feature 4: Fraction
+Feature 4.1 , 4.2, 4.3 : Fraction
