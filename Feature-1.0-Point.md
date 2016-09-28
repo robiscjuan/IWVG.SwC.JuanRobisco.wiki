@@ -8,4 +8,4 @@ Poder modificar las coordenadas. Para ello se programarán dos métodos:
 
 Sustituirán el atributo _x_ y el atributo _y_ , respectivamente, de la clase _Point_.
 
-Realizar los test correspondientes en _PointTest _.
+Realizar los test correspondientes en _PointTest_ .
