@@ -1,6 +1,6 @@
 En la clase _Point_, añadir las siguientes mejoras:
 
-### *Feature 1.0
+### Feature 1.0
 
 Poder modificar las coordenadas. Para ello se programarán dos métodos:
 * setX(int x)
