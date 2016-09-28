@@ -11,7 +11,7 @@ Se creará el método multiplicación:
 multiplication(int numerator,int denominator)
 
 Ejemplo:
-Si tengo el objeto _f = new Fraction(1,2);_ y hago _f.multiplication(2,2)_ , f tendrá como numerator 2 y como denominator 4.
+Si tengo el objeto _f = new Fraction(1,2)_ y hago _f.multiplication(2,2)_ , f tendrá como numerator 2 y como denominator 4.
 
 ### Feature 4.2
 Se creará el método resta:
@@ -19,5 +19,5 @@ Se creará el método resta:
 subtraction(int numerator,int denominator)
 
 Ejemplo:
-Si tengo el objeto _f = new Fraction(5,2);_ y hago _f.multiplication(1,2)_ , f tendrá como numerator 4 y como denominator 2.
+Si tengo el objeto _f = new Fraction(5,2)_ y hago _f.multiplication(1,2)_ , f tendrá como numerator 4 y como denominator 2.
 
