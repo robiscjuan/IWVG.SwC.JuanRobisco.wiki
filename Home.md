@@ -11,15 +11,13 @@ Como ejemplo, si a mi me toca realizar la mejora 1.2 mi rama será feature12Juan
 
 Las mejoras están agrupadas por la Class que se modifica:
 
-* Feature 1.0: Point
-* Feature 2.0: User
-* Feature 3.0: DecimalCollection
-* Feature 4.0 , 4.1, 4.2 : Fraction
+* [Feature 1.0: Point](https://github.com/robiscjuan/IWVG.SwC.JuanRobisco/wiki/Feature-1.X-Point)
+* [Feature 2.0: User](https://github.com/robiscjuan/IWVG.SwC.JuanRobisco/wiki/Feature-2.X-User)
+* [Feature 3.0: DecimalCollection](https://github.com/robiscjuan/IWVG.SwC.JuanRobisco/wiki/Feature-3.X-DecimalCollection)
+* [Feature 4.0 , 4.1, 4.2 : Fraction](https://github.com/robiscjuan/IWVG.SwC.JuanRobisco/wiki/Feature-4.X-Fraction)
 
-# Wiki
 
-[Wiki](https://github.com/robiscjuan/IWVG.SwC.JuanRobisco/wiki)
 
-# TRAVIS CI
+## TRAVIS CI
 
 [Travis CI](https://travis-ci.org/robiscjuan/IWVG.SwC.JuanRobisco)
