@@ -15,3 +15,11 @@ Las mejoras están agrupadas por la Class que se modifica:
 * Feature 2.0: User
 * Feature 3.0: DecimalCollection
 * Feature 4.0 , 4.1, 4.2 : Fraction
+
+# Wiki
+
+[Wiki](https://github.com/robiscjuan/IWVG.SwC.JuanRobisco/wiki)
+
+# TRAVIS CI
+
+[Travis CI](https://travis-ci.org/robiscjuan/IWVG.SwC.JuanRobisco)
