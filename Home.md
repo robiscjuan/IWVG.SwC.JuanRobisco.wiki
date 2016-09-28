@@ -11,7 +11,7 @@ Como ejemplo, si a mi me toca realizar la mejora 1.2 mi rama será feature12Juan
 
 Las mejoras están agrupadas por la Class que se modifica:
 
-Feature 1.0: Point
-Feature 2.0: User
-Feature 3.0: DecimalCollection
-Feature 4.0 , 4.1, 4.2 : Fraction
+* Feature 1.0: Point
+* Feature 2.0: User
+* Feature 3.0: DecimalCollection
+* Feature 4.0 , 4.1, 4.2 : Fraction
