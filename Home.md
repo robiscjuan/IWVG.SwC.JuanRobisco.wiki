@@ -1,7 +1,7 @@
 ### Bienvenidos a la wiki de IWVG.SwC.JuanRobisco
 
 ## Instrucciones
-**Cada programador creará una rama por mejora**. La rama se llamará featureXX_NombreProgramador_. La rama de cada programador se creará a partir de la rama **develop**.
+**Cada programador creará una rama por mejora**. La rama se llamará **featureXX_NombreProgramador_**. La rama de cada programador se creará a partir de la rama **develop**. Una vez terminada la mejora, se hará un merge para incluir ese rama **featureXX_NombreProgramador_** en la rama develop.
 
 Como ejemplo, si a mi me toca realizar la mejora 1.2 mi rama será feature12JuanRobisco.
 
