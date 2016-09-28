@@ -8,7 +8,7 @@ Se creará el método _isPropia_. Las fracciones propias son aquellas cuyo numer
 
 Se creará el método multiplicación:
 
-multiplication(int numerator,int denominator)
+_multiplication(int numerator,int denominator)_
 
 Ejemplo:
 Si tengo el objeto _f = new Fraction(1,2)_ y hago _f.multiplication(2,2)_ , f tendrá como numerator 2 y como denominator 4.
@@ -16,7 +16,7 @@ Si tengo el objeto _f = new Fraction(1,2)_ y hago _f.multiplication(2,2)_ , f te
 ### Feature 4.2
 Se creará el método resta:
 
-subtraction(int numerator,int denominator)
+_subtraction(int numerator,int denominator)_
 
 Ejemplo:
 Si tengo el objeto _f = new Fraction(5,2)_ y hago _f.multiplication(1,2)_ , f tendrá como numerator 4 y como denominator 2.
