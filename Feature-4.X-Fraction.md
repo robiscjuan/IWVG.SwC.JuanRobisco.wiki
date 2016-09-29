@@ -19,7 +19,7 @@ Se creará el método resta:
 _subtraction(int numerator,int denominator)_
 
 Ejemplo:
-Si tengo el objeto _f = new Fraction(5,2)_ y hago _f.multiplication(1,2)_ , f tendrá como numerator 4 y como denominator 2.
+Si tengo el objeto _f = new Fraction(5,2)_ y hago _f.subtraction(1,2)_ , f tendrá como numerator 4 y como denominator 2.
 
 
 Realizar los test correspondientes en _FractionTest_ .
